@@ -40,10 +40,11 @@ this allows us to easily evaluate line integrals. The following theorem allows
 us to do just that. 
 
 \begin{theorem} Let $\myvec{F} = P\myvec{i} + Q\myvec{j}$ be a vector field on
-an open simply-connected region $D$. Suppose that $P$ and $Q$ have continuous
-first-order partial derivatives and that 
+an open simply-connected region $D$, with $P$ and $Q$ having continuous
+first-order partial derivatives in $D$. Then $\myvec{F}$ is conservative
+if and only if 
 $$ \pd{P}{y} = \pd{Q}{x} $$
-on all of $D$. Then $\myvec{F}$ is conservative. 
+on all of $D$. 
 \end{theorem}
 }{% presentation
 \vspace{2in}
@@ -81,7 +82,8 @@ a function $f$ such that $\nabla f=\myvec{F}$.
 \begin{example} Evaluate the integral $\int_C \myvec{F}\cdot d\myvec{r}$, where 
 $$\myvec{F}(x,y) = (3+2xy)\myvec{i}+(x^2-3y^2)\myvec{j}, $$
 and $C$ is the curve given by 
-$$\myvec{r}(t) = e^t\sin t\myvec{i} + e^t\cos t\myvec{j}. $$
+$$\myvec{r}(t) = e^t\sin t\myvec{i} + e^t\cos t\myvec{j}, $$
+where $0\leq t \leq 1$.
 \end{example}
 }{% presentation
 \vspace{3in}
